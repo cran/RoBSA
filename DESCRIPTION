@@ -1,7 +1,7 @@
 Package: RoBSA
 Type: Package
 Title: Robust Bayesian Survival Analysis
-Version: 1.0.4
+Version: 1.1.0
 Maintainer: František Bartoš <f.bartos96@gmail.com>
 Authors@R: c( 
     person("František", "Bartoš", role = c("aut", "cre"),
@@ -30,13 +30,13 @@ Encoding: UTF-8
 RoxygenNote: 7.2.3
 SystemRequirements: JAGS >= 4.3.1 (https://mcmc-jags.sourceforge.io/)
 Depends: R (>= 4.0.0)
-Imports: BayesTools (>= 0.3.0), survival, rjags, runjags, scales, coda,
+Imports: BayesTools (>= 0.4.0), survival, rjags, runjags, scales, coda,
         stats, graphics, rlang, Rdpack
 Suggests: parallel, ggplot2, flexsurv, testthat, vdiffr, knitr,
         rmarkdown, covr
 RdMacros: Rdpack
 NeedsCompilation: yes
-Packaged: 2026-05-07 09:46:23 UTC; fbart
+Packaged: 2026-11-04 19:25:16 UTC; fbart
 Author: František Bartoš [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-0018-5573>),
   Julia M. Haaf [ths] (ORCID: <https://orcid.org/0000-0001-5122-706X>),
@@ -45,4 +45,4 @@ Author: František Bartoš [aut, cre] (ORCID:
   Martyn Plummer [cph] (Original copyright holder of some modified code
     where indicated.)
 Repository: CRAN
-Date/Publication: 2026-05-07 12:40:41 UTC
+Date/Publication: 2026-11-07 23:30:02 UTC
